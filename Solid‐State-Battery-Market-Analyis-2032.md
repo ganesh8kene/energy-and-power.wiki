@@ -46,11 +46,6 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
-	{font-size:10.0pt;
-	text-align:left;
-	vertical-align:top;
-	border:1.0pt solid #CCCCCC;}
 -->
 </style>
 </head>
